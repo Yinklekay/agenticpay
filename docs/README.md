@@ -25,6 +25,7 @@ Use this page as the entry point for the repository's maintained guides. API-spe
 - [Provider routing plans and abuse-report quarantine](../packages/plan-dsl/README.md)
 - [Shared payment policy evaluation](../packages/agent-sdk/policy_evaluation/README.md)
 - [Analyst decision manifest](../contracts/batch_payout/analyst_decision_log/README.md)
+- [Analyst decision log webhook, jurisdiction routing and hash-chain portal](../backend/src/webhooks/analyst_decision_log/README.md)
 - [Ledger write replay guard](../backend/docs/LEDGER_WRITE.md)
 - [Signed escrow capability negotiation](../contracts/escrow/capability_negotiation/README.md)
 - [Provider failover with short-lived scoped tokens](../contracts/escrow/provider_failover/README.md)
