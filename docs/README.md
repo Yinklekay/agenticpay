@@ -27,6 +27,7 @@ Use this page as the entry point for the repository's maintained guides. API-spe
 - [Analyst decision manifest](../contracts/batch_payout/analyst_decision_log/README.md)
 - [Ledger write replay guard](../backend/docs/LEDGER_WRITE.md)
 - [Signed escrow capability negotiation](../contracts/escrow/capability_negotiation/README.md)
+- [Settlement batches with resumable progress](../contracts/escrow/settlement_batch/README.md)
 - [Provider failover with short-lived scoped tokens](../contracts/escrow/provider_failover/README.md)
 - [Signed provider routing intents](../packages/payment-types/provider_routing/README.md)
 - [Credential vault entry behind a feature flag](../packages/payment-types/credential_vault_entry/README.md)
